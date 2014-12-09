@@ -1,7 +1,13 @@
 # [fw-adsize]
 **Example usage:**
 
+To display ad size 336x200
+
     [fw-adsize size="336x200"]
+
+To display ad size 336x200 with name attribute
+
+    [fw-adsize name="large medium"]
 
 ### `size='300x250'` _(recommended)_
 
