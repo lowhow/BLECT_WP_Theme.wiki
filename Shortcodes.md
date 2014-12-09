@@ -4,7 +4,7 @@
 ---
 
 # [fw-adsize]
-**Example usage**
+### Example usage
 
 To display ad size 336x200
 
