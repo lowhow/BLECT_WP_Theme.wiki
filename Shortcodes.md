@@ -1,4 +1,8 @@
 # [fw-adsize]
+**Example usage:**
+
+    [fw-adsize size="336x200"]
+
 ### `size='300x250'` _(recommended)_
 
 Specify ad size: **width by height** = '300x250'. If `size` is specified, `name` will be ignored.
