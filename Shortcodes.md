@@ -1,3 +1,5 @@
+[\[fw-adsize\]](#)
+
 # [fw-adsize]
 **Example usage:**
 
