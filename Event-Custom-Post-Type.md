@@ -1,1 +1,0 @@
-A custom post type for Events
