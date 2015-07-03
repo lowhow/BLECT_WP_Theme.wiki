@@ -1,0 +1,1 @@
+Pluggable Classes available in framework/WordPress/
